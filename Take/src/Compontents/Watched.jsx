@@ -27,11 +27,7 @@ const Watched = () => {
 
     fetchLikedData();
   }, []);
-  
- 
 
-
-   
 
   return (
     <>
